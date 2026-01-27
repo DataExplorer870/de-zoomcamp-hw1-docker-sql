@@ -1,1 +1,0 @@
-# de-zoomcamp-hw1-docker-sql
